@@ -1,0 +1,64 @@
+# Live sound input list and monitor patch sheets
+
+Bring the band and house engineer the same list of sockets, sources and sends. Edit a spreadsheet, print a blank sheet for soundcheck or start with one of four complete examples. The files work offline and contain no macros.
+
+**[Download the Excel workbook](AuxCount-patch.xlsx)** &nbsp; / &nbsp; **[Print a blank PDF](blank-patch.pdf)** &nbsp; / &nbsp; **[Use the blank CSV](blank-patch.csv)**
+
+[Check your band against six mixers](https://auxcount.pages.dev/) · [Open the editable examples](https://auxcount.pages.dev/examples/) · [Check the allocation rules](https://auxcount.pages.dev/method/)
+
+![On the CQ-18T, stereo monitors use outputs 1 and 2, then 3 and 4. Mono mixes take 5 and 6. All six monitor sends are occupied.](monitor-example.png)
+
+## Try the club show
+
+Nine drum mics, a mic and DI on bass, two guitar mics and a lead vocal give **14 XLR feeds**. Plug the keyboard into the separate ST IN left and right jacks of an Allen & Heath CQ-18T. That leaves two of its 16 numbered XLR sockets open.
+
+The output side changes the decision. Two stereo in-ear mixes take four outputs. Two independent mono wedges take two more. All six aux sends are in use, with main left and right reserved for the audience. A guest vocalist can plug into an open input. If they need a fifth independent monitor mix, the crew must revise the monitor plan.
+
+[Open this exact patch](https://auxcount.pages.dev/sheet/#v1=cq18.9.2.2.1.0.1.0.2.2) to see the jack numbers. Check the stage layout separately.
+
+## Four show files
+
+| Setup | Console | XLR feeds | Stereo lines | Monitor outputs used | Files |
+| --- | --- | ---: | ---: | ---: | --- |
+| Club band | CQ-18T | 14 | 1 | 6 of 6 | [PDF](examples/club-band.pdf) / [CSV](examples/club-band.csv) |
+| Acoustic trio | CQ-12T | 6 | 0 | 3 of 6 | [PDF](examples/acoustic-trio.pdf) / [CSV](examples/acoustic-trio.csv) |
+| Four stereo ears | Soundcraft Ui24R | 10 | 2 | 8 of 8 | [PDF](examples/four-stereo-ears.pdf) / [CSV](examples/four-stereo-ears.csv) |
+| Keys and playback | CQ-20B | 1 | 3 | 3 of 6 | [PDF](examples/keys-and-playback.pdf) / [CSV](examples/keys-and-playback.csv) |
+
+**Why the connector matters.** The Ui24R example puts two stereo sources on combo inputs 9/10 and 7/8. Four XLR positions are therefore unavailable to microphones. The CQ-20B example uses both dedicated stereo pairs before taking 15/16 for the third source. Confirm line mode with Hi-Z off on that last pair.
+
+## Use the worksheet at rehearsal
+
+1. Save a copy of the workbook and select **Blank patch** or a show tab. The form has space for 24 input sockets and eight monitor sends. Edit the pale cells, including the act, mixer, date and revision.
+2. Enter one row per physical connection. Give both halves of a stereo source the same name, select the left and right signals and assign separate sockets. Use the same style of socket labels throughout, such as `01`, `02` or `ST IN L`. Label a combo jack by its number regardless of the plug.
+3. Look at **Row check**. *Fill row* means the source or destination, signal or socket is missing. *Duplicate* means a socket label repeats within that section. *Pending* means the line still needs confirmation. Mark **Yes** only after checking the line. *To confirm* includes incomplete, duplicate and pending rows.
+4. Have the engineer verify actual sockets, mix links, routing, DI boxes, stands, cable types and phantom-power requirements. Confirm whether any aux is already occupied. Test each destination before marking it checked.
+5. Send the dated patch with a separate stage plot. Keep personal details out of public copies. The row number on the blank PDF is a line-check reference. Enter the real jack in its own column.
+
+The workbook checks entries, not console capacity or stereo pairing. Changing the mixer label cannot reassign sockets. Use the [browser planner](https://auxcount.pages.dev/) for a fresh allocation. Example PDFs carry a QR link to the original counts and model. Local edits to a worksheet do not change that link. CSV files carry values only. Import socket columns as text if your spreadsheet removes leading zeroes.
+
+## Six mixer records
+
+[Download CSV](data/mixers.csv) · [Download JSON](data/mixers.json)
+
+Each record includes a manufacturer specification, hardware manual, check date and routing note. The diagrams and worksheets are based on documentation. Venue wiring, saved scenes, available buses and jack modes still need a local check.
+
+| Console | XLR positions including combo | Dedicated stereo ¼-inch pairs | Linkable combo pairs | Aux after reserving main L/R |
+| --- | ---: | ---: | ---: | --- |
+| Allen & Heath CQ-12T | 10 | 1 | 2 | 6 TRS |
+| Allen & Heath CQ-18T | 16 | 1 | 4 | 6 TRS |
+| Allen & Heath CQ-20B | 16 | 2 | 4 | 6 XLR |
+| Soundcraft Ui24R | 20 | 0 | 5 | 8 XLR |
+| Mackie DL16S | 16 | 0 | 4 | 6 XLR |
+| Mackie DL32S | 32 | 0 | 8 | 8 XLR |
+
+- `stereo_combo_pairs` gives pairs of numbered inputs that can accept a stereo line source. Each pair used removes two XLR positions. A pair listed here is already part of the XLR total.
+- `dedicated_stereo_quarter_inch` lists independent L/R jack groups. The scope excludes RCA, adapters, USB returns, digital expansion and external stageboxes. Input 6 on the CQ-12T accepts a jack, but 5/6 cannot be linked as a stereo pair.
+- `aux_outputs_with_main_reserved` counts available physical monitor sends under the stated routing assumption. One mono mix uses one send. A stereo mix uses two. Two musicians sharing a mix do not necessarily require two independent mixes.
+- On Mackie DL models verify the last pair before using it for stereo line. The [owner’s manual](https://mackie.com/img/file_resources/DL16S_DL32S_OM.pdf#page=6) describes line inputs. The [specification table](https://mackie.com/img/file_resources/DL16S_DL32S_SS.pdf#page=3) singles out unbalanced Hi-Z mode on that pair. The planner uses it last. Check [Master Fader linking](https://mackie.com/img/file_resources/Master%20Fader_V5_1_RG.pdf#page=79) and the output matrix.
+
+## Sharing and corrections
+
+**AuxCount by Tanner Dery.** You may print, adapt and share the original worksheets, example patches, diagram and mixer data in this kit. Please retain the credit and date when sharing a copy. Manufacturer names, marks and linked documents belong to their respective owners. This permission covers the kit only. Website software and other site content remain separate.
+
+The files carry no retailer links or tracking tags. The AuxCount website has disclosed affiliate links on its separate mixer comparison page. [Report a correction](https://auxcount.pages.dev/contact/) with the model, manual revision and page number. Omit private stage documents and contact details.

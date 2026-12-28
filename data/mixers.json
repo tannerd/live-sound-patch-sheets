@@ -1,0 +1,207 @@
+[
+  {
+    "key": "cq12",
+    "manufacturer": "Allen & Heath",
+    "model": "CQ-12T",
+    "xlr_inputs_including_combo": 10,
+    "stereo_combo_pairs": [
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "dedicated_stereo_quarter_inch": [
+      "ST IN"
+    ],
+    "aux_outputs_with_main_reserved": 6,
+    "aux_connector": "TRS",
+    "note": "Input 6 accepts a jack, but 5/6 cannot be stereo linked on this model. Check that your monitor cables match the six quarter-inch TRS outputs.",
+    "specification": "https://www.allen-heath.com/content/uploads/2024/06/CQ-12T-Tech-Datasheet_Iss3.pdf",
+    "manual": "https://www.allen-heath.com/content/uploads/2023/09/CQ_User_Guide_V1_2_0_iss6.pdf#page=66",
+    "checked": "2026-12-27"
+  },
+  {
+    "key": "cq18",
+    "manufacturer": "Allen & Heath",
+    "model": "CQ-18T",
+    "xlr_inputs_including_combo": 16,
+    "stereo_combo_pairs": [
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "dedicated_stereo_quarter_inch": [
+      "ST IN"
+    ],
+    "aux_outputs_with_main_reserved": 6,
+    "aux_connector": "TRS",
+    "note": "Check how the venue connects monitor feeds. The main pair is XLR, while the six monitor sockets take quarter-inch TRS plugs.",
+    "specification": "https://www.allen-heath.com/content/uploads/2024/06/CQ-18T-Tech-Datasheet_Iss3.pdf",
+    "manual": "https://www.allen-heath.com/content/uploads/2023/09/CQ_User_Guide_V1_2_0_iss6.pdf#page=9",
+    "checked": "2026-12-27"
+  },
+  {
+    "key": "cq20",
+    "manufacturer": "Allen & Heath",
+    "model": "CQ-20B",
+    "xlr_inputs_including_combo": 16,
+    "stereo_combo_pairs": [
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "dedicated_stereo_quarter_inch": [
+      "ST1 IN",
+      "ST2 IN"
+    ],
+    "aux_outputs_with_main_reserved": 6,
+    "aux_connector": "XLR",
+    "note": "Arrange a compatible device for CQ MixPad control. If a third stereo line source uses 15/16, check that those inputs are in line mode with Hi-Z off.",
+    "specification": "https://www.allen-heath.com/content/uploads/2024/06/CQ-20B-Tech-Datasheet_Iss3.pdf",
+    "manual": "https://www.allen-heath.com/content/uploads/2023/09/CQ_User_Guide_V1_2_0_iss6.pdf#page=11",
+    "checked": "2026-12-27"
+  },
+  {
+    "key": "ui24",
+    "manufacturer": "Soundcraft",
+    "model": "Ui24R",
+    "xlr_inputs_including_combo": 20,
+    "stereo_combo_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "dedicated_stereo_quarter_inch": [],
+    "aux_outputs_with_main_reserved": 8,
+    "aux_connector": "XLR",
+    "note": "Keep the first ten sockets available for any planned jack connections. Confirm which Aux Masters are stereo linked and whether any output is already serving a matrix feed.",
+    "specification": "https://adn.harmanpro.com/product_documents/documents/5454_1484867489/Soundcraft_Ui24_SellSheet_12_14_2page_original.pdf",
+    "manual": "https://adn.harmanpro.com/product_documents/documents/5503_1492037684/ui24r_Manual_V1.0_Web_original.pdf#page=11",
+    "checked": "2026-12-27"
+  },
+  {
+    "key": "dl16",
+    "manufacturer": "Mackie",
+    "model": "DL16S",
+    "xlr_inputs_including_combo": 16,
+    "stereo_combo_pairs": [
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "dedicated_stereo_quarter_inch": [],
+    "aux_outputs_with_main_reserved": 6,
+    "aux_connector": "XLR",
+    "note": "Check the 15/16 jack mode when using the last pair for line signals. Verify the DL16S model suffix and Master Fader support on your device. Check the output matrix for mains on 7/8 and aux sends on 1–6 before labeling cables.",
+    "specification": "https://mackie.com/img/file_resources/DL16S_DL32S_SS.pdf#page=1",
+    "manual": "https://mackie.com/img/file_resources/DL16S_DL32S_OM.pdf#page=6",
+    "checked": "2026-12-27"
+  },
+  {
+    "key": "dl32",
+    "manufacturer": "Mackie",
+    "model": "DL32S",
+    "xlr_inputs_including_combo": 32,
+    "stereo_combo_pairs": [
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        27,
+        28
+      ],
+      [
+        29,
+        30
+      ],
+      [
+        31,
+        32
+      ]
+    ],
+    "dedicated_stereo_quarter_inch": [],
+    "aux_outputs_with_main_reserved": 8,
+    "aux_connector": "XLR",
+    "note": "Confirm the 31/32 jack mode before assigning that pair to stereo line. Check the DL32S routing in Master Fader. This plan reserves outputs 9/10 for main left and right and expects the other eight XLR outputs to carry the eight aux buses in order.",
+    "specification": "https://mackie.com/img/file_resources/DL16S_DL32S_SS.pdf#page=2",
+    "manual": "https://mackie.com/img/file_resources/DL16S_DL32S_OM.pdf#page=6",
+    "checked": "2026-12-27"
+  }
+]
