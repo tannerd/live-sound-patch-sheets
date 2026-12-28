@@ -1,6 +1,19 @@
 # Live sound stage plot, input list and monitor patch sheets
 
-**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.2.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.3.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+
+## Before changing the mixer
+
+| Worked comparison and sources | Original show | Alternate patch CSV |
+| --- | --- | --- |
+| [CQ-12T vs CQ-18T](https://auxcount.pages.dev/compare/cq-12t-vs-cq-18t/) | [Two new microphones](field-cards/cq-12t-vs-cq-18t.png) · [PDF + QR](field-cards/cq-12t-vs-cq-18t.pdf) | [Reduce the kit to two approved mics](field-cards/cq-12t-vs-cq-18t-alternate.csv) |
+| [CQ-18T vs CQ-20B](https://auxcount.pages.dev/compare/cq-18t-vs-cq-20b/) | [A second analog pair](field-cards/cq-18t-vs-cq-20b.png) · [PDF + QR](field-cards/cq-18t-vs-cq-20b.pdf) | [Route playback through stereo USB](field-cards/cq-18t-vs-cq-20b-alternate.csv) |
+| [DL16S vs DL32S](https://auxcount.pages.dev/compare/dl16s-vs-dl32s/) | [Two more monitor sends](field-cards/dl16s-vs-dl32s.png) · [PDF + QR](field-cards/dl16s-vs-dl32s.pdf) | [Ask two players about mono](field-cards/dl16s-vs-dl32s-alternate.csv) |
+| [Ui24R vs DL32S](https://auxcount.pages.dev/compare/ui24r-vs-dl32s/) | [A full combo bank](field-cards/ui24r-vs-dl32s.png) · [PDF + QR](field-cards/ui24r-vs-dl32s.pdf) | [Check the separate line input](field-cards/ui24r-vs-dl32s-alternate.csv) |
+
+Each alternative is conditional. The horn example cuts the kit from four mics to two. The CQ-18T option routes playback over a tested stereo USB return. The DL16S plan needs two players to agree to mono. The Ui24R option needs an available, suitable RCA pair. The CSVs flag the USB and RCA routes separately from the numbered patch. Confirm those assignments on the venue copy. Check the exact mixer suffix, main outputs and scene with the engineer.
+
+## Advance the show
 
 Bring the band and house engineer the same list of sockets, sources and sends. Edit a spreadsheet, print a blank sheet for soundcheck or start with one of four complete examples. The files work offline and contain no macros.
 
