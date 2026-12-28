@@ -1,0 +1,13 @@
+Line item,Need,House,Band,Rent or borrow,Confirm
+P3T transmitter channels,,,,,Family and frequency band
+P3R bodypack receivers,,,,,Band and assigned program
+Wired amplifier outputs,,,,,Input type and number of independent mixes
+Earphone pairs,,,,,Plug and adapters
+XLR female to quarter inch TRS,,,,,Balanced and length
+TRS to TRS,,,,,Balanced and length
+XLR female to XLR male,,,,,Balanced and length
+TRS to XLR male,,,,,Balanced and length
+Distribution path,,,,,Input levels and output runs
+Power and batteries,,,,,Check runtime and spares
+RF and antennas,,,,,Venue coordination and permitted channels
+Source,AuxCount,28 Dec 2026,,,https://auxcount.pages.dev/iem/equipment/

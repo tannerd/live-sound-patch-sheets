@@ -1,6 +1,12 @@
 # Live sound stage plot, input list and monitor patch sheets
 
-**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.4.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.5.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+
+## Check the house inventory before renting
+
+[Blank stock sheet](field-cards/venue-stock.csv) · [Completed shared-mix example](field-cards/house-check.csv) · [Printable rental card](field-cards/rental-card.png) · [Build a custom IEM list](https://auxcount.pages.dev/iem/equipment/?utm_source=github&utm_medium=referral&utm_campaign=first100)
+
+The example CSV starts before credits. The card shows the same four wireless listeners with a P3T, one compatible P3R and four earphone pairs on hand. That leaves three receivers and two balanced leads. Ask the venue about model, band codes, quantities, cable lengths, RF coordination and power. The planner copies a venue request with full requirements and a link that excludes personal stock. No message is sent automatically.
 
 ## Four listeners on an XR18 or MR18
 
@@ -113,4 +119,4 @@ Each record includes a manufacturer specification, hardware manual, check date a
 
 **AuxCount by Tanner Dery.** You may print, adapt and share the original worksheets, example patches, diagram and mixer data in this kit. Please retain the credit and date when sharing a copy. Manufacturer names, marks and linked documents belong to their respective owners. This permission covers the kit only. Website software and other site content remain separate.
 
-The files carry no retailer links or tracking tags. The AuxCount website has disclosed affiliate links on its separate mixer comparison page. [Report a correction](https://auxcount.pages.dev/contact/) with the model, manual revision and page number. Omit private stage documents and contact details.
+The files carry no retailer links or tracking tags. The AuxCount website has disclosed affiliate links on its comparison and equipment pages. [Report a correction](https://auxcount.pages.dev/contact/) with the model, manual revision and page number. Omit private stage documents and contact details.
