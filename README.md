@@ -1,6 +1,12 @@
 # Live sound stage plot, input list and monitor patch sheets
 
-**[Check a used in-ear pack](https://auxcount.pages.dev/iem/wireless/?utm_source=github&utm_medium=referral&utm_campaign=first100)** · [Band workbook](https://github.com/tannerd/live-sound-patch-sheets/releases/download/v1.6.0/Band-equipment.xlsx) · [Label card](https://github.com/tannerd/live-sound-patch-sheets/releases/download/v1.6.0/Used-in-ear-labels.png) · [New input list](https://auxcount.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=first100#planner) · [Offline kit](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.6.0.zip)
+**[Check a used in-ear pack](https://auxcount.pages.dev/iem/wireless/?utm_source=github&utm_medium=referral&utm_campaign=first100)** · [Band workbook](https://github.com/tannerd/live-sound-patch-sheets/releases/download/v1.6.0/Band-equipment.xlsx) · [Label card](https://github.com/tannerd/live-sound-patch-sheets/releases/download/v1.6.0/Used-in-ear-labels.png) · [New input list](https://auxcount.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=first100#planner) · [Original v1.6 kit](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.6.0.zip)
+
+## Looking at two used offers?
+
+[Print the one-page A/B worksheet](advance/used-pack-check.pdf) · [Watch the 28-second example](https://youtube.com/shorts/jAV8Vt22OWw) · [Try the mismatched P3RA H20](https://auxcount.pages.dev/iem/wireless/?utm_source=github&utm_medium=referral&utm_campaign=first100#pair=P3T-G20~P3RA-H20)
+
+Have a bandmate read the transmitter label while you check the listing. Mark any unknown suffix pending. For a verified pair, compare shipping, fees, power supplies and missing parts. An offer of $190 with $15 in fees and $35 in missing parts totals $240 before any repairs. Keep seller details off shared copies.
 
 ## Which spare goes with a Shure P3T G20?
 

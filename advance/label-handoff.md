@@ -2,6 +2,8 @@
 
 Use one copy per transmitted program. Keep a dated private copy. Confirm the exact model markings before counting any loan or rental.
 
+[Compare two listings on paper](used-pack-check.pdf) · [Check the G20 vs H20 example](https://youtube.com/shorts/jAV8Vt22OWw)
+
 ## Seller photos
 
 Could I see photos of the transmitter and bodypack model labels, with serial numbers covered? Which full band suffix is printed on each? What mode did you use to test them together? Which power supply, batteries, leads, earphones and rack hardware are included?
