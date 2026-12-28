@@ -1,5 +1,7 @@
 # Live sound input list and monitor patch sheets
 
+**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.0.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+
 Bring the band and house engineer the same list of sockets, sources and sends. Edit a spreadsheet, print a blank sheet for soundcheck or start with one of four complete examples. The files work offline and contain no macros.
 
 **[Download the Excel workbook](AuxCount-patch.xlsx)** &nbsp; / &nbsp; **[Print a blank PDF](blank-patch.pdf)** &nbsp; / &nbsp; **[Use the blank CSV](blank-patch.csv)**
