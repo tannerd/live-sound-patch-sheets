@@ -1,6 +1,6 @@
-# Live sound input list and monitor patch sheets
+# Live sound stage plot, input list and monitor patch sheets
 
-**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.0.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.1.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
 
 Bring the band and house engineer the same list of sockets, sources and sends. Edit a spreadsheet, print a blank sheet for soundcheck or start with one of four complete examples. The files work offline and contain no macros.
 
@@ -9,6 +9,22 @@ Bring the band and house engineer the same list of sockets, sources and sends. E
 [Check your band against six mixers](https://auxcount.pages.dev/) · [Open the editable examples](https://auxcount.pages.dev/examples/) · [Check the allocation rules](https://auxcount.pages.dev/method/)
 
 ![On the CQ-18T, stereo monitors use outputs 1 and 2, then 3 and 4. Mono mixes take 5 and 6. All six monitor sends are occupied.](monitor-example.png)
+
+## Can a CQ-18T handle four stereo in-ear mixes?
+
+This band brings ten XLR feeds plus stereo keys and playback. The inputs fit. Four separate stereo mixes need eight monitor sends, two more than the CQ-18T has with main left and right reserved. If two players agree to mono, two stereo and two mono mixes use six sends. Otherwise the Ui24R takes this patch with all eight sends occupied.
+
+**[Move the players in draw.io](https://app.diagrams.net/?splash=0&mode=device#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftannerd%2Flive-sound-patch-sheets%2Fmain%2Fexamples%2Ffour-stereo-mixes.drawio)** · [Save the editable file](examples/four-stereo-mixes.drawio) · [Open this exact patch](https://auxcount.pages.dev/#v1=ui24.5.1.1.3.0.1.1.0.4) · [Try the six-send compromise](https://auxcount.pages.dev/#v1=cq18.5.1.1.3.0.1.1.2.2)
+
+| Who needs the file? | What to use |
+| --- | --- |
+| House engineer | [Ui24R venue PDF](examples/Ui24R-venue.pdf) with six stage positions and a numbered patch |
+| Band choosing a desk | [Full Ui24R PDF](examples/Ui24R-stage-plot.pdf) including the six-mixer comparison |
+| Band checking a smaller desk | [CQ-18T shortfall PDF](examples/CQ-18T-shortfall.pdf) with the two missing outputs marked |
+
+Open the PDF in a form reader, fill in positions and equipment, save a local copy and check it before sharing. The drawing is a starting layout viewed from the audience. Moving blocks does not recalculate sockets. Each QR reopens only the original counts or patch. Do not put a private rider in a public issue.
+
+![Six mixer comparison showing the CQ-18T needs two more monitor outputs. The Ui24R and DL32S have enough.](examples/CQ-18T-gear-check.png)
 
 ## Try the club show
 
