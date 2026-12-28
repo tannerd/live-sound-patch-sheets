@@ -1,14 +1,33 @@
 # Live sound stage plot, input list and monitor patch sheets
 
-**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.6.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+**[Check a used in-ear pack](https://auxcount.pages.dev/iem/wireless/?utm_source=github&utm_medium=referral&utm_campaign=first100)** · [Band workbook](https://github.com/tannerd/live-sound-patch-sheets/releases/download/v1.6.0/Band-equipment.xlsx) · [Label card](https://github.com/tannerd/live-sound-patch-sheets/releases/download/v1.6.0/Used-in-ear-labels.png) · [New input list](https://auxcount.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=first100#planner) · [Offline kit](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.6.0.zip)
+
+## Which spare goes with a Shure P3T G20?
+
+One transmitter is already on the rack. Three sellers have receivers. Pick a listing to open both labels in the checker.
+
+| Receiver label | What the label tells you | Next step |
+| --- | --- | --- |
+| [P9RA+ G6](https://auxcount.pages.dev/iem/wireless/?utm_source=github&utm_medium=referral&utm_campaign=first100#pair=P3T-G20~P9RAplus-G6) | Both ranges include 500 MHz. The systems differ. | Hold for model-specific confirmation. |
+| [P3R H20](https://auxcount.pages.dev/iem/wireless/?utm_source=github&utm_medium=referral&utm_campaign=first100#pair=P3T-G20~P3R-H20) | Same family. H20 starts at 518 MHz. G20 ends at 512 MHz. | Ask for the correct band. |
+| [P3R G20](https://auxcount.pages.dev/iem/wireless/?utm_source=github&utm_medium=referral&utm_campaign=first100#pair=P3T-G20~P3R-G20) | Same family and band. | Check local coordination, operating mode and a bench test. |
+
+**Missing a suffix?** Ask for clear photos of the model and band markings with serial numbers covered. [Copy the seller questions](advance/label-handoff.md). Keep an unverified receiver in the pending column of the workbook. Never choose a frequency from this example.
+
+Sources · [Shure PSM 300, p. 27](https://pubs.shure.com/view/guide/PSM300/en-US.pdf#page=27) · [Shure PSM 900, p. 25](https://pubs.shure.com/view/guide/PSM900/en-US.pdf#page=25). The linked AuxCount site includes disclosed affiliate links.
+
+<details>
+<summary>Show the label comparison card</summary>
+
+<img src="field-cards/used-in-ear-check.png" width="340" alt="The P3T G20 and P9RA+ G6 tuning bars overlap between 488 and 506 MHz, across two different systems.">
+
+</details>
 
 ## Who brings the missing packs?
 
-[Download the band equipment spreadsheet](Band-equipment.xlsx) · [Reconcile a shared stereo rig](https://auxcount.pages.dev/band-worksheet/?utm_source=github&utm_medium=referral&utm_campaign=first100#kit=xr18~0~s04~0~00) · [Save the label card](field-cards/used-in-ear-check.png)
+[Reconcile a shared stereo rig](https://auxcount.pages.dev/band-worksheet/?utm_source=github&utm_medium=referral&utm_campaign=first100#kit=xr18~0~s04~0~00) · [Workbook source](Band-equipment.xlsx)
 
 Open the spreadsheet in Excel or import it into a private spreadsheet. Use the blue cells. If four receivers are needed, one is confirmed and two are pending, the sheet shows one to find and two to verify. Move the confirmed one into Pending too if its RF label is still unknown. Enter the contents of a kit once. Keep venue notes and contact details off public forks.
-
-A P3T G20 and P9RA+ G6 both cover 500 MHz. They belong to different product families. [Compare this pair](https://auxcount.pages.dev/iem/wireless/?utm_source=github&utm_medium=referral&utm_campaign=first100#pair=P3T-G20~P9RAplus-G6) or reuse the [seller and venue questions](advance/label-handoff.md). Check the full model, suffix, modes and local RF plan before booking. Updated 28 December 2026.
 
 ## Check the house inventory before renting
 
@@ -127,4 +146,4 @@ Each record includes a manufacturer specification, hardware manual, check date a
 
 **AuxCount by Tanner Dery.** You may print, adapt and share the original worksheets, example patches, diagram and mixer data in this kit. Please retain the credit and date when sharing a copy. Manufacturer names, marks and linked documents belong to their respective owners. This permission covers the kit only. Website software and other site content remain separate.
 
-The files carry no retailer links or tracking tags. The AuxCount website has disclosed affiliate links on its comparison and equipment pages. [Report a correction](https://auxcount.pages.dev/contact/) with the model, manual revision and page number. Omit private stage documents and contact details.
+The kit has no retailer links. Some links to the free tools identify GitHub as the source. The AuxCount website has disclosed affiliate links on its comparison and equipment pages. [Report a correction](https://auxcount.pages.dev/contact/) with the model, manual revision and page number. Omit private stage documents and contact details.
