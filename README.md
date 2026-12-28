@@ -1,11 +1,18 @@
 # Live sound stage plot, input list and monitor patch sheets
 
-**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.3.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.4.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+
+## Four listeners on an XR18 or MR18
+
+[Plan a monitor mix](https://auxcount.pages.dev/iem/?utm_source=github&utm_medium=referral&utm_campaign=first100) · [Wiring card](field-cards/monitor-card.png) · [Monitor CSV](field-cards/alternative.csv)
+
+On the six local XLR sends, three independent stereo balances fill 1/2, 3/4 and 5/6. Four would need eight sends. Try two stereo plus two independent mono with the players’ agreement. Four receivers can also share one stereo balance on a compatible system. Each wired listener still needs an amplified output. Check the saved output map, bus links and pack modes before rehearsal. Main L/R stays on the audience.
 
 ## Before changing the mixer
 
 | Worked comparison and sources | Original show | Alternate patch CSV |
 | --- | --- | --- |
+| [XR18 vs MR18](https://auxcount.pages.dev/compare/xr18-vs-mr18/?utm_source=github&utm_medium=referral&utm_campaign=first100) | [Fourth stereo mix](field-cards/xr18-vs-mr18.png) · [PDF + QR](field-cards/xr18-vs-mr18.pdf) | [Two stereo, two mono on the XR18](field-cards/xr18-vs-mr18-alternate.csv) |
 | [CQ-12T vs CQ-18T](https://auxcount.pages.dev/compare/cq-12t-vs-cq-18t/) | [Two new microphones](field-cards/cq-12t-vs-cq-18t.png) · [PDF + QR](field-cards/cq-12t-vs-cq-18t.pdf) | [Reduce the kit to two approved mics](field-cards/cq-12t-vs-cq-18t-alternate.csv) |
 | [CQ-18T vs CQ-20B](https://auxcount.pages.dev/compare/cq-18t-vs-cq-20b/) | [A second analog pair](field-cards/cq-18t-vs-cq-20b.png) · [PDF + QR](field-cards/cq-18t-vs-cq-20b.pdf) | [Route playback through stereo USB](field-cards/cq-18t-vs-cq-20b-alternate.csv) |
 | [DL16S vs DL32S](https://auxcount.pages.dev/compare/dl16s-vs-dl32s/) | [Two more monitor sends](field-cards/dl16s-vs-dl32s.png) · [PDF + QR](field-cards/dl16s-vs-dl32s.pdf) | [Ask two players about mono](field-cards/dl16s-vs-dl32s-alternate.csv) |
@@ -19,7 +26,7 @@ Bring the band and house engineer the same list of sockets, sources and sends. E
 
 **[Download the Excel workbook](AuxCount-patch.xlsx)** &nbsp; / &nbsp; **[Print a blank PDF](blank-patch.pdf)** &nbsp; / &nbsp; **[Use the blank CSV](blank-patch.csv)**
 
-[Check your band against six mixers](https://auxcount.pages.dev/) · [Open the editable examples](https://auxcount.pages.dev/examples/) · [Check the allocation rules](https://auxcount.pages.dev/method/)
+[Check your band against eight mixers](https://auxcount.pages.dev/) · [Open the editable examples](https://auxcount.pages.dev/examples/) · [Check the allocation rules](https://auxcount.pages.dev/method/)
 
 ![On the CQ-18T, stereo monitors use outputs 1 and 2, then 3 and 4. Mono mixes take 5 and 6. All six monitor sends are occupied.](monitor-example.png)
 
@@ -44,12 +51,12 @@ This band brings ten XLR feeds plus stereo keys and playback. The inputs fit. Fo
 | Who needs the file? | What to use |
 | --- | --- |
 | House engineer | [Ui24R venue PDF](examples/Ui24R-venue.pdf) with six stage positions and a numbered patch |
-| Band choosing a desk | [Full Ui24R PDF](examples/Ui24R-stage-plot.pdf) including the six-mixer comparison |
+| Band choosing a desk | [Full Ui24R PDF](examples/Ui24R-stage-plot.pdf) including the eight-mixer comparison |
 | Band checking a smaller desk | [CQ-18T shortfall PDF](examples/CQ-18T-shortfall.pdf) with the two missing outputs marked |
 
 Open the PDF in a form reader, fill in positions and equipment, save a local copy and check it before sharing. The drawing is a starting layout viewed from the audience. Moving blocks does not recalculate sockets. Each QR reopens only the original counts or patch. Do not put a private rider in a public issue.
 
-![Six mixer comparison showing the CQ-18T needs two more monitor outputs. The Ui24R and DL32S have enough.](examples/CQ-18T-gear-check.png)
+![Eight mixer comparison showing the CQ-18T needs two more monitor outputs. The Ui24R and DL32S have enough.](examples/CQ-18T-gear-check.png)
 
 ## Try the club show
 
@@ -80,7 +87,7 @@ The output side changes the decision. Two stereo in-ear mixes take four outputs.
 
 The workbook checks entries, not console capacity or stereo pairing. Changing the mixer label cannot reassign sockets. Use the [browser planner](https://auxcount.pages.dev/) for a fresh allocation. Example PDFs carry a QR link to the original counts and model. Local edits to a worksheet do not change that link. CSV files carry values only. Import socket columns as text if your spreadsheet removes leading zeroes.
 
-## Six mixer records
+## Eight mixer records
 
 [Download CSV](data/mixers.csv) · [Download JSON](data/mixers.json)
 
@@ -94,6 +101,8 @@ Each record includes a manufacturer specification, hardware manual, check date a
 | Soundcraft Ui24R | 20 | 0 | 5 | 8 XLR |
 | Mackie DL16S | 16 | 0 | 4 | 6 XLR |
 | Mackie DL32S | 32 | 0 | 8 | 8 XLR |
+| Behringer XR18 | 16 | 1 | 8 | 6 XLR |
+| Midas MR18 | 16 | 1 | 8 | 6 XLR |
 
 - `stereo_combo_pairs` gives pairs of numbered inputs that can accept a stereo line source. Each pair used removes two XLR positions. A pair listed here is already part of the XLR total.
 - `dedicated_stereo_quarter_inch` lists independent L/R jack groups. The scope excludes RCA, adapters, USB returns, digital expansion and external stageboxes. Input 6 on the CQ-12T accepts a jack, but 5/6 cannot be linked as a stereo pair.

@@ -203,5 +203,103 @@
     "specification": "https://mackie.com/img/file_resources/DL16S_DL32S_SS.pdf#page=2",
     "manual": "https://mackie.com/img/file_resources/DL16S_DL32S_OM.pdf#page=6",
     "checked": "2026-12-27"
+  },
+  {
+    "key": "xr18",
+    "manufacturer": "Behringer",
+    "model": "XR18",
+    "xlr_inputs_including_combo": 16,
+    "stereo_combo_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "dedicated_stereo_quarter_inch": [
+      "17/18"
+    ],
+    "aux_outputs_with_main_reserved": 6,
+    "aux_connector": "XLR",
+    "note": "Check for the R in XR18. The tabletop X18 has different connectors. Input 17 is left, 18 is right. Expect limited processing on this pair. Check analog vs USB source selection, bus links and the output map.",
+    "specification": "https://www.behringer.com/en/products/0605-AAD",
+    "manual": "https://cdn.mediavalet.com/aunsw/musictribe/C7_rCyq0m06k_g811vAcMQ/rX5MZCiSgkaicbD7w7bp_A/Original/M_BE_0605-AAA_X-AIR_EN.pdf#page=5",
+    "checked": "2026-12-28"
+  },
+  {
+    "key": "mr18",
+    "manufacturer": "Midas",
+    "model": "MR18",
+    "xlr_inputs_including_combo": 16,
+    "stereo_combo_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "dedicated_stereo_quarter_inch": [
+      "17/18"
+    ],
+    "aux_outputs_with_main_reserved": 6,
+    "aux_connector": "XLR",
+    "note": "Confirm the MR18, including the full 16-channel mic bank. Input 17 is left, 18 is right. Expect limited processing on this pair. Check analog vs USB source selection, bus links and the output map.",
+    "specification": "https://midasconsoles.com/en/products/0605-AAF",
+    "manual": "https://cdn.mediavalet.com/aunsw/musictribe/R7nEcEsI30GLpHhB4KaQVA/-QJR6oL_sEahkj8G95IaVA/Original/QSG_MI_0605-AAF_MR18_WW.pdf#page=10",
+    "checked": "2026-12-28"
   }
 ]
