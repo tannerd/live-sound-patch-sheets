@@ -1,6 +1,6 @@
 # Live sound stage plot, input list and monitor patch sheets
 
-**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.1.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.2.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
 
 Bring the band and house engineer the same list of sockets, sources and sends. Edit a spreadsheet, print a blank sheet for soundcheck or start with one of four complete examples. The files work offline and contain no macros.
 
@@ -9,6 +9,18 @@ Bring the band and house engineer the same list of sockets, sources and sends. E
 [Check your band against six mixers](https://auxcount.pages.dev/) · [Open the editable examples](https://auxcount.pages.dev/examples/) · [Check the allocation rules](https://auxcount.pages.dev/method/)
 
 ![On the CQ-18T, stereo monitors use outputs 1 and 2, then 3 and 4. Mono mixes take 5 and 6. All six monitor sends are occupied.](monitor-example.png)
+
+## Compare the house desk with a rental
+
+Each sheet compares two mixers against the **same next show**. Scan the QR code to change the choice. The PDF contains counts and mixer models. No prices, logins or retailer links. The optional planning website has disclosed shopping links on a separate model page.
+
+| Change at rehearsal | Printable decision | Interactive comparison |
+| --- | --- | --- |
+| Two extra vocals plus analog playback | [CQ-18T and CQ-20B](examples/vocals-and-playback.pdf) | [Which stereo pair uses two mic sockets?](https://auxcount.pages.dev/compare/#pair=cq18.9.2.2.1.0.1.0.2.2~cq18.9.2.2.3.0.1.1.2.2~cq20) |
+| Fourth independent stereo IEM mix | [CQ-18T and Ui24R](examples/four-stereo-mixes.pdf) | [Can two performers switch to mono?](https://auxcount.pages.dev/compare/) |
+| Fifth stereo mix | [Ui24R and DL32S](examples/five-stereo-mixes.pdf) | [Check headphone routing before renting](https://auxcount.pages.dev/compare/#pair=ui24.5.1.1.3.0.1.1.0.4~ui24.5.1.1.3.0.1.1.0.5~dl32) |
+
+[Start with your lineup](https://auxcount.pages.dev/upgrade/), choose a second desk and copy the band note. For the house engineer, send the confirmed numbered patch with the stage plot. The [advance checklist and worksheets](advance/Start%20here.md) track who brings each DI, stand, monitor cable and backup.
 
 ## Can a CQ-18T handle four stereo in-ear mixes?
 
