@@ -1,6 +1,14 @@
 # Live sound stage plot, input list and monitor patch sheets
 
-**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.5.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+**[Download the complete offline kit as a ZIP](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.6.0.zip)** · [Calculate a new input list](https://auxcount.pages.dev/#planner)
+
+## Who brings the missing packs?
+
+[Download the band equipment spreadsheet](Band-equipment.xlsx) · [Reconcile a shared stereo rig](https://auxcount.pages.dev/band-worksheet/?utm_source=github&utm_medium=referral&utm_campaign=first100#kit=xr18~0~s04~0~00) · [Save the label card](field-cards/used-in-ear-check.png)
+
+Open the spreadsheet in Excel or import it into a private spreadsheet. Use the blue cells. If four receivers are needed, one is confirmed and two are pending, the sheet shows one to find and two to verify. Move the confirmed one into Pending too if its RF label is still unknown. Enter the contents of a kit once. Keep venue notes and contact details off public forks.
+
+A P3T G20 and P9RA+ G6 both cover 500 MHz. They belong to different product families. [Compare this pair](https://auxcount.pages.dev/iem/wireless/?utm_source=github&utm_medium=referral&utm_campaign=first100#pair=P3T-G20~P9RAplus-G6) or reuse the [seller and venue questions](advance/label-handoff.md). Check the full model, suffix, modes and local RF plan before booking. Updated 28 December 2026.
 
 ## Check the house inventory before renting
 
