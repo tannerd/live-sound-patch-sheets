@@ -1,6 +1,6 @@
 # Live sound stage plot, input list and monitor patch sheets
 
-**[Check a used in-ear pack](https://auxcount.pages.dev/iem/wireless/?utm_source=github&utm_medium=referral&utm_campaign=first100)** · [Band workbook](https://github.com/tannerd/live-sound-patch-sheets/releases/download/v1.6.0/Band-equipment.xlsx) · [Label card](https://github.com/tannerd/live-sound-patch-sheets/releases/download/v1.6.0/Used-in-ear-labels.png) · [New input list](https://auxcount.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=first100#planner) · [Original v1.6 kit](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.6.0.zip)
+**[Check a used in-ear pack or enter a Shure code like P3RA-G20](https://auxcount.pages.dev/iem/wireless/?utm_source=github&utm_medium=referral&utm_campaign=first100)** · [Band workbook](https://github.com/tannerd/live-sound-patch-sheets/releases/download/v1.6.0/Band-equipment.xlsx) · [Label card](https://github.com/tannerd/live-sound-patch-sheets/releases/download/v1.6.0/Used-in-ear-labels.png) · [New input list](https://auxcount.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=first100#planner) · [Original v1.6 kit](https://github.com/tannerd/live-sound-patch-sheets/archive/refs/tags/v1.6.0.zip)
 
 ## Looking at two used offers?
 
